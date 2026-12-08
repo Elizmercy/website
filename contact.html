@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Elion Daily Grind</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 class="heading">The Elion Daily Grind</h1>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html"><button type="button">Home</button></a></li>
+                <li><a href="about.html"><button type="button">About</button></a></li>
+                <li><a href="menu.html"><button type="button">Menu</button></a></li>
+                <li><a href="contact.html"><button type="button">Contact</button></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contact-page">
+        <section class="contact-intro card1">
+            <p class="contact-eyebrow">Get in touch</p>
+            <h2>Contact Us</h2>
+            <p class="contact-lead">Have a question, want to book a table, or interested in catering? Send us a message and we will get back to you within 24 hours.</p>
+
+            <div class="contact-details" aria-label="Our contact details">
+                <div class="contact-detail">
+                    <span class="detail-label">Visit us</span>
+                    <span>pamba street,soroti</span>
+                </div>
+                <div class="contact-detail">
+                    <span class="detail-label">Call us</span>
+                    <a href="tel:+15551234567">(+256) 7686236277</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-form-wrap" aria-labelledby="contact-form-heading">
+            <form class="contact-form" action="https://formspree.io/f/xqpbajzq" method="POST">
+                <h3 id="contact-form-heading">Send a message</h3>
+                <input type="hidden" name="_subject" value="New message from The Elion Daily Grind website">
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" autocomplete="name" required>
+
+                <label for="email">Your Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
+
+                <button type="submit">Send Message</button>
+                <p class="contact-form-status" id="contact-form-status" role="status" aria-live="polite" hidden></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The Daily Grind. Designed by PixelCraft Web Studio.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

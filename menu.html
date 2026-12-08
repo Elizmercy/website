@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Elion Daily Grind</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 class="heading">The Elion Daily Grind</h1>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html"><button type="button">Home</button></a></li>
+                <li><a href="about.html"><button type="button">About</button></a></li>
+                <li><a href="menu.html"><button type="button">Menu</button></a></li>
+                <li><a href="contact.html"><button type="button">Contact</button></a></li>
+            </ul>
+        </nav>
+
+    </header>
+    <main>
+        <h2>Our Signature Menu</h2>
+        <div class="grid-container">
+            <div class="card">
+                <img src="coffee1 (2).jpg" class="card-img">
+                <h3>Classic Espresso</h3>
+                <p>A double shot of our house blend.</p>
+                <p><strong>Ugx.9000</strong></p>
+            </div>
+            <div class="card">
+    <img src="coffee3.jpg" class="card-img">
+                <h3>Vanilla Latte</h3>
+                <p>Espresso with steamed milkand vanilla syrup</p>
+                <p><strong>Ugx.7500</strong></p>
+            </div>
+            <div class="card">
+            <img src="coffee2.jpg" class="card-img">
+                <h3>Butter Croissant</h3>
+                <p>Flaky , buttery and baked fresh daily</p>
+                <p><strong>ugx.6500</strong></p>
+            </div>
+        </div>
+
+        <section class="interactive-box">
+            <h2>Build Your Own Coffee</h2>
+            <p>Customize your drink and see the price instantly!</p>
+
+            <label for="size">Size:</label>
+            <select id="size">
+                <option value="small">Small(Base Price)</option>
+                <option value="large">Large(+ugx.4500)</option>
+            </select>
+
+            <label for="milk">Milk Type:</label>
+            <select id="milk">
+                <option value="whole">Whole Milk</option>
+                <option value="oat">Oat Milk (+Ugx.500)</option>
+                <option value="almond">Almond Milk (+Ugx.2000)</option>
+            </select>
+
+            <label for="shots">Extra Espresso Shots (Ugx.450 each):</label>
+            <input type="number" id="shots" value="0" min="0" max="4">
+
+            <button onclick="calculateCoffeeTotal()">Calculate Total</button>
+            <h3 id="coffee-result"></h3>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The Daily Grind. Designed by PixelCraft Web Studio.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
